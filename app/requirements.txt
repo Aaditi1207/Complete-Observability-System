@@ -1,0 +1,6 @@
+flask
+prometheus_client
+jaeger-client
+requests
+six
+
